@@ -1,38 +1,35 @@
-# Hey there, I'm M Preetham!
+# Hey, I'm M Preetham 👋
 
-I'm a Computer Science student who loves building software that actually solves everyday problems.
+I'm a Computer Science student working toward becoming a **Full-Stack Web Developer**. I enjoy building practical web applications end-to-end—connecting Python backends and databases to clean, responsive frontends.
 
-Most of my time goes into **Python backends and working with APIs**. I really enjoy connecting real-world data sources (like handling Google OAuth 2.0 and fetching Gmail threads), cleaning up messy payloads, and using **Google Gemini** to turn raw data into clean, structured summaries and daily action lists.
-
-On the frontend, I like building clean, responsive web apps with **React, TypeScript, and Tailwind CSS**, and shipping them live on **Vercel**. Lately, I've also been diving into **native Android development (Kotlin & Jetpack Compose)** so I can bring my backend tools straight onto mobile screens.
-
-I'm currently looking for an **internship opportunity** where I can contribute to backend systems, AI integrations, or full-stack web apps and learn from experienced engineers!
+I'm starting fresh on this GitHub account to document my full-stack projects properly, write cleaner code, and grow toward **software engineering / full-stack internship opportunities**.
 
 ---
 
-### What I Work With
+### Tech Stack
 
-- **Languages:** Python, TypeScript, JavaScript, Kotlin, SQL, HTML/CSS
-- **Backend & APIs:** Python, Google OAuth 2.0, Gmail REST API, REST APIs, Webhooks, BeautifulSoup
-- **AI & LLMs:** Google Gemini API, Prompt Engineering, Structured JSON extraction
-- **Frontend:** React, Next.js, Tailwind CSS, Vercel
-- **Currently Learning:** Native Android development (Kotlin, Jetpack Compose, Material 3)
-- **Everyday Tools:** Git, GitHub, ADB, Postman, VS Code
+- **Frontend:** HTML5, CSS3, JavaScript, Jinja2
+- **Backend:** Python, Flask, REST APIs
+- **Databases:** MongoDB (`pymongo`), SQL
+- **Tools:** Git, GitHub, VS Code, Postman
 
 ---
 
-### Featured Projects
+### Projects
 
-- **BriefingOS:** An automated email assistant that authenticates with Gmail, parses and cleans incoming emails, and prompts Gemini AI to deliver daily briefings and action checklists with Discord alerts.
-- **[MyTasker](https://my-tasker-livid.vercel.app):** A clean task and productivity web app built and deployed live on Vercel.
-- **[Forge Cloud Workspace](https://forge-navy-iota.vercel.app):** A modern cloud-focused workspace UI deployed on Vercel.
-- **MusicSwipe:** An Android music discovery app experiment using gesture-based navigation in Kotlin.
-- **Weather Web App:** A lightweight weather intelligence app built with Python and REST APIs.
+- **[Todo App](https://github.com/preetham-workspace/todo_app)** — Full-stack task manager built with Python Flask, MongoDB, Jinja2, CSS, and vanilla JavaScript (`fetch` API) supporting create, read, update, toggle, and delete operations.
+- **[ClassroomWallpaperReset](https://github.com/preetham-workspace/ClassroomWallpaperReset)** — Windows utility to automatically restore default classroom wallpapers on startup/logon, complete with a single-file installer builder and lock/unlock controls.
 
 ---
 
-### Let's Connect!
+### Currently Focusing On
 
-I'm always open to discussing new ideas, tech, or internship opportunities.
+- Building complete full-stack web apps with clean backend APIs and responsive frontends
+- Improving code structure, error handling, and database modeling with Python, Flask, and MongoDB
+
+---
+
+### Let's Connect
+
 - **Email:** [preetham.workspace@gmail.com](mailto:preetham.workspace@gmail.com)
 - **GitHub:** [@preetham-workspace](https://github.com/preetham-workspace)
